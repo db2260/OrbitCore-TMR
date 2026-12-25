@@ -1,0 +1,218 @@
+{
+  "status": "routed",
+  "pcb_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Boltzmann labs\\OrbitCore-TMR\\.copperpilot\\tmp\\staging\\orbitcore-pcb-02\\candidate\\OrbitCore-TMR.kicad_pcb",
+  "dsn_path": "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.dsn",
+  "ses_path": "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.ses",
+  "jar_path": "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+  "output_pcb_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Boltzmann labs\\OrbitCore-TMR\\.copperpilot\\tmp\\staging\\orbitcore-pcb-02\\candidate\\OrbitCore-TMR.kicad_pcb",
+  "segment_count_before": 346,
+  "segment_count_after": 2439,
+  "timings_sec": {
+    "import_pcbnew_sec": 0.09399999998277053,
+    "java_check_sec": 0.10899999999674037,
+    "download_jar_sec": 0.0,
+    "export_dsn_sec": 0.35899999999674037,
+    "freerouting_sec": 902.359999999986,
+    "import_ses_sec": 0.5939999999827705
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\test1\\AppData\\Local\\CopperPilot\\runtimes\\java\\25.0.4.1+1\\jdk-25.0.4.1+1-jre\\bin\\java.exe",
+        "-Djava.awt.headless=true",
+        "-jar",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+        "--gui.enabled=false",
+        "--router.job_timeout=00:14:55",
+        "-de",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.dsn",
+        "-do",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.ses",
+        "-mp",
+        "20",
+        "-mt",
+        "4",
+        "-da"
+      ],
+      "freerouting_options": {
+        "headless": true,
+        "disable_analytics": true,
+        "disable_logging": false,
+        "ignore_net_classes": [],
+        "extra_args": [],
+        "max_passes": 20,
+        "threads": 4
+      },
+      "option_warnings": [],
+      "returncode": 0,
+      "stdout_tail": "2026-12-24 07:57:12.157 INFO   Freerouting v2.2.4 (build-date: 2026-05-13)\n2026-12-24 07:57:14.553 INFO   New version available: v2.6.0\n2026-12-24 07:57:15.161 INFO   [78E2E7\\D9FFCE] Job '78E2E7\\D9FFCE' started at 2026-12-24T12:57:15.160280600Z.\n2026-12-24 08:00:06.339 INFO   [78E2E7\\D9FFCE] Auto-router pass #1 on board '1520ba83b98a127e0750abb6503bfca3' was completed in 2 minutes 50.37 seconds with the score of 899.27 (164 unrouted), using 165.86 CPU seconds and the job allocated 48.11 GB of memory so far.\n2026-12-24 08:02:35.531 INFO   [78E2E7\\D9FFCE] Auto-router pass #2 on board '6fa2b82c02c5391a7ed42023b3af617b' was completed in 2 minutes 28.86 seconds with the score of 943.43 (99 unrouted), using 311.48 CPU seconds and the job allocated 92.33 GB of memory so far.\n2026-12-24 08:04:38.048 INFO   [78E2E7\\D9FFCE] Auto-router pass #3 on board '46165a3bca4d5a344ea93447be7cf9dd' was completed in 2 minutes 2.24 seconds with the score of 959.22 (72 unrouted), using 431.53 CPU seconds and the job allocated 131.08 GB of memory so far.\n2026-12-24 08:06:47.353 INFO   [78E2E7\\D9FFCE] Auto-router pass #4 on board 'da7def721126e01c1adc74ef3b46e153' was completed in 2 minutes 9.03 seconds with the score of 967.62 (57 unrouted), using 557.97 CPU seconds and the job allocated 167.73 GB of memory so far.\n2026-12-24 08:09:07.658 INFO   [78E2E7\\D9FFCE] Auto-router pass #5 on board '33bf3433eecff1a0694f7dedfbc39710' was completed in 2 minutes 19.83 seconds with the score of 977.76 (37 unrouted), using 694.52 CPU seconds and the job allocated 201.60 GB of memory so far.\n2026-12-24 08:10:39.416 INFO   [78E2E7\\D9FFCE] Auto-router pass #6 on board 'a85cdcf06323a47e5fadd377d02a31e4' was completed in 1 minute 31.28 seconds with the score of 977.67 (37 unrouted), using 783.30 CPU seconds and the job allocated 221.67 GB of memory so far.\n2026-12-24 08:11:55.736 INFO   [78E2E7\\D9FFCE] Auto-router pass #7 on board '2c4d9c203583200c88afe5a8ae02953c' was completed in 1 minute 15.92 seconds with the score of 983.38 (25 unrouted), using 858.23 CPU seconds and the job allocated 241.96 GB of memory so far.\n2026-12-24 08:12:12.063 INFO   [78E2E7\\D9FFCE] Auto-router pass #8 on board 'f6ffe0d17396bcf83d44a2f3224a3257' was completed in 15.94 seconds with the score of 985.21 (21 unrouted), using 873.12 CPU seconds and the job allocated 246.02 GB of memory so far.\n2026-12-24 08:12:12.420 INFO   [78E2E7\\D9FFCE] Auto-router session completed with timeout: started with 356 unrouted nets, completed in 14 minutes 56.96 seconds, final score: 985.21 (21 unrouted), using 873.12 total CPU seconds, 246.02 GB total allocated, and 1067.18 MB peak heap usage.\n",
+      "stderr_tail": "",
+      "elapsed_sec": 902.359999999986,
+      "freerouting_telemetry": {
+        "started_unrouted": 356,
+        "final_score": 985.21,
+        "final_unrouted": 21,
+        "total_passes": 8,
+        "cpu_seconds": 873.12,
+        "peak_heap_mb": 1067.18,
+        "pass_history": [
+          {
+            "pass": 1,
+            "time_sec": 170.37,
+            "score": 899.27,
+            "unrouted": 164,
+            "violations": 0
+          },
+          {
+            "pass": 2,
+            "time_sec": 148.86,
+            "score": 943.43,
+            "unrouted": 99,
+            "violations": 0
+          },
+          {
+            "pass": 3,
+            "time_sec": 122.24,
+            "score": 959.22,
+            "unrouted": 72,
+            "violations": 0
+          },
+          {
+            "pass": 4,
+            "time_sec": 129.03,
+            "score": 967.62,
+            "unrouted": 57,
+            "violations": 0
+          },
+          {
+            "pass": 5,
+            "time_sec": 139.83,
+            "score": 977.76,
+            "unrouted": 37,
+            "violations": 0
+          },
+          {
+            "pass": 6,
+            "time_sec": 91.28,
+            "score": 977.67,
+            "unrouted": 37,
+            "violations": 0
+          },
+          {
+            "pass": 7,
+            "time_sec": 75.92,
+            "score": 983.38,
+            "unrouted": 25,
+            "violations": 0
+          },
+          {
+            "pass": 8,
+            "time_sec": 15.94,
+            "score": 985.21,
+            "unrouted": 21,
+            "violations": 0
+          }
+        ],
+        "board_unchanged": false,
+        "final_violations": 0,
+        "stopped_at_time_limit": true
+      }
+    }
+  ],
+  "warnings": [],
+  "notes": [
+    "Using FreeRouting JAR at C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+    "After import, run fill_pcb_zones / kicad-cli pcb drc --refill-zones to regenerate copper pours.",
+    "status: routed means SES imported, not 100% connected. segment_count_* is not connectivity. Inspect freerouting_telemetry (final_unrouted, pass_history) before waiting on later DRC."
+  ],
+  "next_actions": [
+    "Java exit 0 / status routed means SES imported or the process finished, not 100% connected. Inspect freerouting_telemetry, then run run_drc and list_nets.",
+    "FreeRouting reached --timeout-sec after 8 pass(es) with 21 connection(s) unrouted; the partial routing was imported and kept. Route the rest with a larger --timeout-sec or a --nets group; do not unroute the board to start over.",
+    "Retune allowed flags in order: --max-passes/--timeout-sec, then optimizer strategy (-us/-is/-hr) and --threads, then a smaller --nets group or a different group order.",
+    "Do not relax KiCad rules, --rules-file, Edge.Cuts, stackup, or via/track geometry as a routing lever without exhausted hyperparameter retries, RCA, DFM evidence, and ask_user_question."
+  ],
+  "freerouting_telemetry": {
+    "started_unrouted": 356,
+    "final_score": 985.21,
+    "final_unrouted": 21,
+    "total_passes": 8,
+    "cpu_seconds": 873.12,
+    "peak_heap_mb": 1067.18,
+    "pass_history": [
+      {
+        "pass": 1,
+        "time_sec": 170.37,
+        "score": 899.27,
+        "unrouted": 164,
+        "violations": 0
+      },
+      {
+        "pass": 2,
+        "time_sec": 148.86,
+        "score": 943.43,
+        "unrouted": 99,
+        "violations": 0
+      },
+      {
+        "pass": 3,
+        "time_sec": 122.24,
+        "score": 959.22,
+        "unrouted": 72,
+        "violations": 0
+      },
+      {
+        "pass": 4,
+        "time_sec": 129.03,
+        "score": 967.62,
+        "unrouted": 57,
+        "violations": 0
+      },
+      {
+        "pass": 5,
+        "time_sec": 139.83,
+        "score": 977.76,
+        "unrouted": 37,
+        "violations": 0
+      },
+      {
+        "pass": 6,
+        "time_sec": 91.28,
+        "score": 977.67,
+        "unrouted": 37,
+        "violations": 0
+      },
+      {
+        "pass": 7,
+        "time_sec": 75.92,
+        "score": 983.38,
+        "unrouted": 25,
+        "violations": 0
+      },
+      {
+        "pass": 8,
+        "time_sec": 15.94,
+        "score": 985.21,
+        "unrouted": 21,
+        "violations": 0
+      }
+    ],
+    "board_unchanged": false,
+    "final_violations": 0,
+    "stopped_at_time_limit": true
+  }
+}
+
+STDERR:
+Adding duplicate image handler for 'PNG file'
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+Adding duplicate image handler for 'WebP file'

@@ -1,0 +1,120 @@
+{
+  "status": "routed",
+  "pcb_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Boltzmann labs\\OrbitCore-TMR\\.copperpilot\\tmp\\staging\\orbitcore-pcb-01\\candidate\\OrbitCore-TMR.kicad_pcb",
+  "dsn_path": "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.dsn",
+  "ses_path": "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.ses",
+  "jar_path": "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+  "output_pcb_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Boltzmann labs\\OrbitCore-TMR\\.copperpilot\\tmp\\staging\\orbitcore-pcb-01\\candidate\\OrbitCore-TMR.kicad_pcb",
+  "segment_count_before": 346,
+  "segment_count_after": 984,
+  "timings_sec": {
+    "import_pcbnew_sec": 0.10999999998603016,
+    "java_check_sec": 0.09299999999348074,
+    "download_jar_sec": 0.0,
+    "export_dsn_sec": 0.4380000000237487,
+    "freerouting_sec": 303.0470000000205,
+    "import_ses_sec": 0.6410000000032596
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\test1\\AppData\\Local\\CopperPilot\\runtimes\\java\\25.0.4.1+1\\jdk-25.0.4.1+1-jre\\bin\\java.exe",
+        "-Djava.awt.headless=true",
+        "-jar",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+        "--gui.enabled=false",
+        "--router.job_timeout=00:04:55",
+        "-de",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.dsn",
+        "-do",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.ses",
+        "-mp",
+        "15",
+        "-mt",
+        "4",
+        "-da"
+      ],
+      "freerouting_options": {
+        "headless": true,
+        "disable_analytics": true,
+        "disable_logging": false,
+        "ignore_net_classes": [],
+        "extra_args": [],
+        "max_passes": 15,
+        "threads": 4
+      },
+      "option_warnings": [],
+      "returncode": 0,
+      "stdout_tail": "2026-12-24 07:39:28.601 INFO   Freerouting v2.2.4 (build-date: 2026-05-13)\n2026-12-24 07:39:31.792 INFO   New version available: v2.6.0\n2026-12-24 07:39:32.174 INFO   [5B5140\\3A083A] Job '5B5140\\3A083A' started at 2026-12-24T12:39:32.172608100Z.\n2026-12-24 07:44:28.630 INFO   [5B5140\\3A083A] Auto-router pass #1 on board '9be3caf8b89a0cc5ee503ed77e22459b' was completed in 4 minutes 55.55 seconds with the score of 895.70 (169 unrouted), using 284.56 CPU seconds and the job allocated 49.21 GB of memory so far.\n2026-12-24 07:44:28.991 INFO   [5B5140\\3A083A] Auto-router session completed with timeout: started with 356 unrouted nets, completed in 4 minutes 56.47 seconds, final score: 895.70 (169 unrouted), using 284.56 total CPU seconds, 49.21 GB total allocated, and 582.13 MB peak heap usage.\n",
+      "stderr_tail": "",
+      "elapsed_sec": 303.0470000000205,
+      "freerouting_telemetry": {
+        "started_unrouted": 356,
+        "final_score": 895.7,
+        "final_unrouted": 169,
+        "total_passes": 1,
+        "cpu_seconds": 284.56,
+        "peak_heap_mb": 582.13,
+        "pass_history": [
+          {
+            "pass": 1,
+            "time_sec": 295.55,
+            "score": 895.7,
+            "unrouted": 169,
+            "violations": 0
+          }
+        ],
+        "board_unchanged": false,
+        "final_violations": 0,
+        "stopped_at_time_limit": true
+      }
+    }
+  ],
+  "warnings": [],
+  "notes": [
+    "Using FreeRouting JAR at C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+    "After import, run fill_pcb_zones / kicad-cli pcb drc --refill-zones to regenerate copper pours.",
+    "status: routed means SES imported, not 100% connected. segment_count_* is not connectivity. Inspect freerouting_telemetry (final_unrouted, pass_history) before waiting on later DRC."
+  ],
+  "next_actions": [
+    "Java exit 0 / status routed means SES imported or the process finished, not 100% connected. Inspect freerouting_telemetry, then run run_drc and list_nets.",
+    "FreeRouting reached --timeout-sec after 1 pass(es) with 169 connection(s) unrouted; the partial routing was imported and kept. Route the rest with a larger --timeout-sec or a --nets group; do not unroute the board to start over.",
+    "Retune allowed flags in order: --max-passes/--timeout-sec, then optimizer strategy (-us/-is/-hr) and --threads, then a smaller --nets group or a different group order.",
+    "Do not relax KiCad rules, --rules-file, Edge.Cuts, stackup, or via/track geometry as a routing lever without exhausted hyperparameter retries, RCA, DFM evidence, and ask_user_question."
+  ],
+  "freerouting_telemetry": {
+    "started_unrouted": 356,
+    "final_score": 895.7,
+    "final_unrouted": 169,
+    "total_passes": 1,
+    "cpu_seconds": 284.56,
+    "peak_heap_mb": 582.13,
+    "pass_history": [
+      {
+        "pass": 1,
+        "time_sec": 295.55,
+        "score": 895.7,
+        "unrouted": 169,
+        "violations": 0
+      }
+    ],
+    "board_unchanged": false,
+    "final_violations": 0,
+    "stopped_at_time_limit": true
+  }
+}
+
+STDERR:
+Adding duplicate image handler for 'PNG file'
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+Adding duplicate image handler for 'WebP file'

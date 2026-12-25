@@ -1,0 +1,290 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3ab4b94e-7ad7-471e-adad-390c7647b26b")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 31.75 140.97)
+		(size 26.67 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "04221f93-6748-4545-b61a-13105f357663")
+		(property "Sheetname" "mcu_c"
+			(at 31.75 140.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_c.kicad_sch"
+			(at 31.75 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrbitCore-TMR"
+				(path "/3ab4b94e-7ad7-471e-adad-390c7647b26b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 66.04)
+		(size 26.67 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "245e0970-e869-49f5-9b1f-2aa1adf34c68")
+		(property "Sheetname" "logic"
+			(at 85.09 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "logic.kicad_sch"
+			(at 85.09 88.2146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrbitCore-TMR"
+				(path "/3ab4b94e-7ad7-471e-adad-390c7647b26b"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 25.4)
+		(size 26.67 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "397c77d8-694f-4ef5-8e91-9034a724ff4c")
+		(property "Sheetname" "buses"
+			(at 85.09 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buses.kicad_sch"
+			(at 85.09 47.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrbitCore-TMR"
+				(path "/3ab4b94e-7ad7-471e-adad-390c7647b26b"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 63.5)
+		(size 26.67 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4b9cbce8-4d76-406b-9715-9a3341c5b639")
+		(property "Sheetname" "mcu_a"
+			(at 26.67 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_a.kicad_sch"
+			(at 26.67 85.6746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrbitCore-TMR"
+				(path "/3ab4b94e-7ad7-471e-adad-390c7647b26b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 24.13)
+		(size 26.67 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "63d81a12-97f5-40e5-9eaf-e8cf320b123e")
+		(property "Sheetname" "power"
+			(at 26.67 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 26.67 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrbitCore-TMR"
+				(path "/3ab4b94e-7ad7-471e-adad-390c7647b26b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 105.41)
+		(size 26.67 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "809fb11f-112e-452c-910e-5cded2d1030a")
+		(property "Sheetname" "mcu_b"
+			(at 30.48 104.6984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_b.kicad_sch"
+			(at 30.48 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrbitCore-TMR"
+				(path "/3ab4b94e-7ad7-471e-adad-390c7647b26b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

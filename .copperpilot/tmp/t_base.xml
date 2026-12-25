@@ -1,0 +1,1755 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\test1\\OneDrive\\Desktop\\Boltzmann labs\\OrbitCore-TMR\\.copperpilot\\tmp\\staging\\high-med-fixes\\baseline\\logic.kicad_sch")
+		(date "2026-12-24T11:37:58")
+		(tool "Eeschema 10.0.1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "logic.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C103")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7ada22fb-52fc-48d6-8529-19bbdbfb01ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C104")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5e4c34ef-7230-4c53-bccc-ef3693e17bda")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C105")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3dbb91de-b5c6-4a86-aa04-52c11c2e7e4c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C106")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2da1eccd-4ac1-47be-bec8-720bee263c9f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C107")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fea47027-19d9-4786-bcac-c7121b3a8186")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J8")
+			(value "CRITICAL CMD")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "CONN2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4e608c91-6d44-41d8-809e-6145a97ee84f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R66")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "69150472-65de-4369-a6dc-f58b55bd1255")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U41")
+			(value "74LVC00")
+			(footprint "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "74LVC00")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d55191c7-9264-4dfe-a3f4-a2bab4b01ca8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U42")
+			(value "74LVC00")
+			(footprint "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "74LVC00")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9f5585e7-5d3d-4424-b45d-bf01bd9285e0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U43")
+			(value "74LVC00")
+			(footprint "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "74LVC00")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2af9b9b2-e2c8-4929-bf04-d97a959821f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U44")
+			(value "74LVC08")
+			(footprint "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "74LVC08")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f7c6d16c-0816-4224-aecf-a1460ae1ad81")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U45")
+			(value "74LVC32")
+			(footprint "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:TSSOP-14_4.4x5mm_P0.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "obc")
+				(part "74LVC32")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value ".copperpilot/tmp/staging/high-med-fixes/baseline/logic.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "419f2c99-aba7-4116-a0d4-d55b9b8edcf9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "obc")
+			(part "74LVC00")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC00")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "1B")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "1Y")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "2A")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "2B")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "2Y")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "3Y")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "3A")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "3B")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "4Y")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "4A")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "4B")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "obc")
+			(part "74LVC08")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC08")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "1B")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "1Y")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "2A")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "2B")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "2Y")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "3Y")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "3A")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "3B")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "4Y")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "4A")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "4B")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "obc")
+			(part "74LVC32")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC32")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "1B")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "1Y")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "2A")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "2B")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "2Y")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "3Y")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "3A")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "3B")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "4Y")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "4A")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "4B")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "obc")
+			(part "C")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "obc")
+			(part "CONN2")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "CONN2")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "obc")
+			(part "R")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "C103")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C105")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C106")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C107")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U41")
+				(pin "14")
+				(pinfunction "VCC_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "14")
+				(pinfunction "VCC_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "14")
+				(pinfunction "VCC_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U44")
+				(pin "14")
+				(pinfunction "VCC_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "14")
+				(pinfunction "VCC_14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "AB")
+			(class "Default")
+			(node
+				(ref "U44")
+				(pin "3")
+				(pinfunction "1Y_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "AB_BC")
+			(class "Default")
+			(node
+				(ref "U45")
+				(pin "3")
+				(pinfunction "1Y_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "4")
+				(pinfunction "2A_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "BC")
+			(class "Default")
+			(node
+				(ref "U44")
+				(pin "6")
+				(pinfunction "2Y_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "2")
+				(pinfunction "1B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "CA")
+			(class "Default")
+			(node
+				(ref "U44")
+				(pin "8")
+				(pinfunction "3Y_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "5")
+				(pinfunction "2B_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "CMD_A")
+			(class "Default")
+			(node
+				(ref "U44")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U44")
+				(pin "10")
+				(pinfunction "3B_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "CMD_B")
+			(class "Default")
+			(node
+				(ref "U44")
+				(pin "2")
+				(pinfunction "1B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U44")
+				(pin "4")
+				(pinfunction "2A_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "CMD_C")
+			(class "Default")
+			(node
+				(ref "U44")
+				(pin "5")
+				(pinfunction "2B_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U44")
+				(pin "9")
+				(pinfunction "3A_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "CMD_OUT")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R66")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "6")
+				(pinfunction "2Y_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "DRV_B")
+			(class "Default")
+			(node
+				(ref "U43")
+				(pin "3")
+				(pinfunction "1Y_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "DRV_C")
+			(class "Default")
+			(node
+				(ref "U43")
+				(pin "6")
+				(pinfunction "2Y_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "EN_A")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "12")
+				(pinfunction "4A_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U41")
+				(pin "13")
+				(pinfunction "4B_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U41")
+				(pin "3")
+				(pinfunction "1Y_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "EN_B")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "6")
+				(pinfunction "2Y_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "10")
+				(pinfunction "3B_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "2")
+				(pinfunction "1B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "EN_C")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "8")
+				(pinfunction "3Y_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "4")
+				(pinfunction "2A_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "5")
+				(pinfunction "2B_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C103")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C104")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C105")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C106")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C107")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R66")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U41")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "10")
+				(pinfunction "3B_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "12")
+				(pinfunction "4A_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "13")
+				(pinfunction "4B_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "9")
+				(pinfunction "3A_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U44")
+				(pin "12")
+				(pinfunction "4A_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U44")
+				(pin "13")
+				(pinfunction "4B_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U44")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "10")
+				(pinfunction "3B_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "12")
+				(pinfunction "4A_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "13")
+				(pinfunction "4B_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U45")
+				(pin "9")
+				(pinfunction "3A_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "KILL_A")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "11")
+				(pinfunction "4Y_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "12")
+				(pinfunction "4A_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "9")
+				(pinfunction "3A_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "KILL_B")
+			(class "Default")
+			(node
+				(ref "U42")
+				(pin "13")
+				(pinfunction "4B_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U42")
+				(pin "3")
+				(pinfunction "1Y_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "KILL_C")
+			(class "Default")
+			(node
+				(ref "U42")
+				(pin "6")
+				(pinfunction "2Y_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "OE_B_N")
+			(class "Default")
+			(node
+				(ref "U42")
+				(pin "8")
+				(pinfunction "3Y_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "2")
+				(pinfunction "1B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "OE_C_N")
+			(class "Default")
+			(node
+				(ref "U42")
+				(pin "11")
+				(pinfunction "4Y_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "4")
+				(pinfunction "2A_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U43")
+				(pin "5")
+				(pinfunction "2B_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "VA_B")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "4")
+				(pinfunction "2A_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "VA_C")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "9")
+				(pinfunction "3A_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "VB_A")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "VB_C")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "10")
+				(pinfunction "3B_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "VC_A")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "2")
+				(pinfunction "1B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "VC_B")
+			(class "Default")
+			(node
+				(ref "U41")
+				(pin "5")
+				(pinfunction "2B_5")
+				(pintype "passive")
+			)
+		)
+	)
+)

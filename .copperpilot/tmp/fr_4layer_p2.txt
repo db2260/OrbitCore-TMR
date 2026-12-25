@@ -1,0 +1,72 @@
+{
+  "status": "error",
+  "error": "FreeRouting timed out after 480s (subprocess --timeout-sec; not FreeRouting -t).",
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\test1\\AppData\\Local\\CopperPilot\\runtimes\\java\\25.0.4.1+1\\jdk-25.0.4.1+1-jre\\bin\\java.exe",
+        "-Djava.awt.headless=true",
+        "-jar",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+        "--gui.enabled=false",
+        "--router.job_timeout=00:06:55",
+        "-de",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.dsn",
+        "-do",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\BOLTZM~1\\ORBITC~1\\.copperpilot\\skills\\kicad_autorouter\\cache\\OrbitCore-TMR.ses",
+        "-mp",
+        "15",
+        "-mt",
+        "4",
+        "-us",
+        "hybrid",
+        "-da"
+      ],
+      "freerouting_options": {
+        "headless": true,
+        "disable_analytics": true,
+        "disable_logging": false,
+        "ignore_net_classes": [],
+        "extra_args": [],
+        "max_passes": 15,
+        "threads": 4,
+        "board_update_strategy": "hybrid"
+      },
+      "option_warnings": [],
+      "returncode": null,
+      "stdout_tail": "2026-12-24 07:45:34.304 INFO   Freerouting v2.2.4 (build-date: 2026-05-13)\n2026-12-24 07:45:37.277 INFO   New version available: v2.6.0\n2026-12-24 07:45:38.261 INFO   [971010\\F0BEB3] Job '971010\\F0BEB3' started at 2026-12-24T12:45:38.261277700Z.\n",
+      "stderr_tail": "",
+      "elapsed_sec": 480.10899999999674,
+      "freerouting_telemetry": {
+        "started_unrouted": null,
+        "final_score": null,
+        "final_unrouted": 0,
+        "total_passes": 0,
+        "cpu_seconds": null,
+        "peak_heap_mb": null,
+        "pass_history": [],
+        "board_unchanged": false,
+        "stopped_at_time_limit": false
+      },
+      "timed_out": true
+    }
+  ],
+  "freerouting_telemetry": {
+    "started_unrouted": null,
+    "final_score": null,
+    "final_unrouted": 0,
+    "total_passes": 0,
+    "cpu_seconds": null,
+    "peak_heap_mb": null,
+    "pass_history": [],
+    "board_unchanged": false,
+    "stopped_at_time_limit": false
+  },
+  "next_actions": [
+    "Java exit 0 / status routed means SES imported or the process finished, not 100% connected. Inspect freerouting_telemetry, then run run_drc and list_nets.",
+    "Subprocess --timeout-sec elapsed. Re-run with a larger --timeout-sec and/or fewer --max-passes, or route a smaller --nets group; keep headless.",
+    "Do not relax KiCad rules, --rules-file, Edge.Cuts, stackup, or via/track geometry as a routing lever without exhausted hyperparameter retries, RCA, DFM evidence, and ask_user_question."
+  ]
+}
+
+STDERR:

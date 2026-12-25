@@ -1,0 +1,3583 @@
+[
+ {
+  "ref": "R56",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_SCL",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "R36",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_CMD",
+   "CMD_B"
+  ]
+ },
+ {
+  "ref": "C56",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "U41",
+  "val": "74LVC00",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "EN_A",
+   "EN_B",
+   "EN_C",
+   "GND",
+   "KILL_A",
+   "VA_B",
+   "VA_C",
+   "VB_A",
+   "VB_C",
+   "VC_A",
+   "VC_B"
+  ]
+ },
+ {
+  "ref": "U7",
+  "val": "TPS62933",
+  "fp": "SOT-583-8",
+  "w": 2.69,
+  "h": 2.83,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "BST_3V3A",
+   "FB_3V3A",
+   "GND",
+   "SS_3V3A",
+   "SW_3V3A",
+   "VP_A",
+   "unconnected-(U7-EN-Pad2)",
+   "unconnected-(U7-RT-Pad1)"
+  ]
+ },
+ {
+  "ref": "C64",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C29",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_B"
+  ]
+ },
+ {
+  "ref": "C91",
+  "val": "27p",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_OSC_OUT",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C54",
+  "val": "27p",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_OSC_IN",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R19",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_TXN",
+   "B_RXP"
+  ]
+ },
+ {
+  "ref": "R14",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "FB_3V3A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C82",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "R18",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "FB_3V3B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C8",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C48",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "R20",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_TXP",
+   "C_RXN"
+  ]
+ },
+ {
+  "ref": "R24",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VA_C"
+  ]
+ },
+ {
+  "ref": "C98",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U9",
+  "val": "TLV75518P",
+  "fp": "SOT-23-5",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+3V3",
+   "GND",
+   "LDO_A",
+   "unconnected-(U9-NC-Pad4)"
+  ]
+ },
+ {
+  "ref": "C23",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_B"
+  ]
+ },
+ {
+  "ref": "U20",
+  "val": "MR25H40",
+  "fp": "DFN-8-1EP_6x5mm_P1.27mm_EP2x2mm",
+  "w": 7.91,
+  "h": 5.71,
+  "cx": -0.23,
+  "cy": -0.03,
+  "nets": [
+   "A_MCS",
+   "A_MMISO",
+   "A_MMOSI",
+   "A_MSCK",
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C106",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R10",
+  "val": "50m 1%",
+  "fp": "R_1206_3216Metric",
+  "w": 4.61,
+  "h": 2.31,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "EF_B",
+   "VP_B"
+  ]
+ },
+ {
+  "ref": "C27",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R27",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_ILIM",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R8",
+  "val": "88.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "OV_B",
+   "RTN_B"
+  ]
+ },
+ {
+  "ref": "R33",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VB_C"
+  ]
+ },
+ {
+  "ref": "R39",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_BOOT0",
+   "GND"
+  ]
+ },
+ {
+  "ref": "Y2",
+  "val": "8MHz",
+  "fp": "Crystal_SMD_Abracon_ABM3-2Pin_5.0x3.2mm",
+  "w": 6.59,
+  "h": 4.25,
+  "cx": -0.02,
+  "cy": 0.0,
+  "nets": [
+   "B_OSC_IN",
+   "B_OSC_OUT"
+  ]
+ },
+ {
+  "ref": "C73",
+  "val": "27p",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_OSC_OUT",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C89",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_NRST",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C6",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VIN"
+  ]
+ },
+ {
+  "ref": "J7",
+  "val": "PAYLOAD",
+  "fp": "PinHeader_1x10_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 26.45,
+  "cx": 0.0,
+  "cy": 11.43,
+  "nets": [
+   "+1V8",
+   "+3V3",
+   "+5V",
+   "BUS_CS",
+   "BUS_MISO",
+   "BUS_MOSI",
+   "BUS_SCK",
+   "BUS_SCL",
+   "BUS_SDA",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U1",
+  "val": "TPS26600",
+  "fp": "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias",
+  "w": 8.22,
+  "h": 5.59,
+  "cx": -0.19,
+  "cy": 0.0,
+  "nets": [
+   "DVDT_A",
+   "EF_A",
+   "GND",
+   "ILIM_A",
+   "OV_A",
+   "RTN_A",
+   "UV_A",
+   "VIN",
+   "unconnected-(U1-FLT-Pad14)",
+   "unconnected-(U1-IMON-Pad10)",
+   "unconnected-(U1-MODE-Pad6)",
+   "unconnected-(U1-NC-Pad13)",
+   "unconnected-(U1-NC-Pad4)",
+   "unconnected-(U1-SHDN-Pad7)"
+  ]
+ },
+ {
+  "ref": "U13",
+  "val": "TPS62933",
+  "fp": "SOT-583-8",
+  "w": 2.69,
+  "h": 2.83,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "BST_3V3B",
+   "FB_3V3B",
+   "GND",
+   "SS_3V3B",
+   "SW_3V3B",
+   "VP_B",
+   "unconnected-(U13-EN-Pad2)",
+   "unconnected-(U13-RT-Pad1)"
+  ]
+ },
+ {
+  "ref": "U19",
+  "val": "TPS3828-33",
+  "fp": "SOT-23-5",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "A_NRST",
+   "A_WDI",
+   "GND",
+   "VMCU_A",
+   "unconnected-(U19-MR-Pad3)"
+  ]
+ },
+ {
+  "ref": "J2",
+  "val": "SWD A",
+  "fp": "PinHeader_1x05_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 13.75,
+  "cx": 0.0,
+  "cy": 5.08,
+  "nets": [
+   "A_NRST",
+   "A_SWCLK",
+   "A_SWDIO",
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C88",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C9",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_A"
+  ]
+ },
+ {
+  "ref": "C42",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R23",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_VOTE_P",
+   "VA_C"
+  ]
+ },
+ {
+  "ref": "R15",
+  "val": "52.3k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5B",
+   "FB_5B"
+  ]
+ },
+ {
+  "ref": "C32",
+  "val": "10n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "SS_3V3B"
+  ]
+ },
+ {
+  "ref": "C30",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_B"
+  ]
+ },
+ {
+  "ref": "C65",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "U34",
+  "val": "TCAN330",
+  "fp": "SOIC-8_3.9x4.9mm_P1.27mm",
+  "w": 7.45,
+  "h": 5.58,
+  "cx": 0.0,
+  "cy": -0.07,
+  "nets": [
+   "CANB_H",
+   "CANB_L",
+   "C_C2RX",
+   "C_C2TX",
+   "GND",
+   "KILL_C",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "J3",
+  "val": "SWD B",
+  "fp": "PinHeader_1x05_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 13.75,
+  "cx": 0.0,
+  "cy": 5.08,
+  "nets": [
+   "B_NRST",
+   "B_SWCLK",
+   "B_SWDIO",
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C49",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C24",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_B"
+  ]
+ },
+ {
+  "ref": "C85",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "J5",
+  "val": "CAN A",
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 8.67,
+  "cx": 0.0,
+  "cy": 2.54,
+  "nets": [
+   "CANA_H",
+   "CANA_L",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C1",
+  "val": "10n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "DVDT_A",
+   "RTN_A"
+  ]
+ },
+ {
+  "ref": "C45",
+  "val": "2.2u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_VCAP2",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R64",
+  "val": "120 DNP",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "CANA_H",
+   "CANA_L"
+  ]
+ },
+ {
+  "ref": "J1",
+  "val": "VIN 6-12V",
+  "fp": "PinHeader_1x02_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 6.14,
+  "cx": 0.0,
+  "cy": 1.27,
+  "nets": [
+   "GND",
+   "VIN"
+  ]
+ },
+ {
+  "ref": "R12",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "FB_5A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U8",
+  "val": "LM66100",
+  "fp": "SOT-363_SC-70-6",
+  "w": 2.95,
+  "h": 2.51,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+3V3",
+   "BK_3V3A",
+   "GND",
+   "unconnected-(U8-NC-Pad4)",
+   "unconnected-(U8-ST-Pad5)"
+  ]
+ },
+ {
+  "ref": "R32",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_VOTE_N",
+   "VB_C"
+  ]
+ },
+ {
+  "ref": "R48",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "CMD_C",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R35",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VB_A"
+  ]
+ },
+ {
+  "ref": "U18",
+  "val": "STM32H743VI",
+  "fp": "LQFP-100_14x14mm_P0.5mm",
+  "w": 17.51,
+  "h": 17.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_BOOT0",
+   "A_C1RX",
+   "A_C1TX",
+   "A_C2RX",
+   "A_C2TX",
+   "A_CMD",
+   "A_MCS",
+   "A_MMISO",
+   "A_MMOSI",
+   "A_MSCK",
+   "A_NRST",
+   "A_OSC_IN",
+   "A_OSC_OUT",
+   "A_PCS",
+   "A_PMISO",
+   "A_PMOSI",
+   "A_PSCK",
+   "A_RXN",
+   "A_RXP",
+   "A_SCL",
+   "A_SDA",
+   "A_SWCLK",
+   "A_SWDIO",
+   "A_TXN",
+   "A_TXP",
+   "A_VCAP1",
+   "A_VCAP2",
+   "A_VOTE_N",
+   "A_VOTE_P",
+   "A_WDI",
+   "GND",
+   "VMCU_A",
+   "unconnected-(U18-PA0-Pad22)",
+   "unconnected-(U18-PA1-Pad23)",
+   "unconnected-(U18-PA10-Pad69)",
+   "unconnected-(U18-PA11-Pad70)",
+   "unconnected-(U18-PA12-Pad71)",
+   "unconnected-(U18-PA15-Pad77)",
+   "unconnected-(U18-PA2-Pad24)",
+   "unconnected-(U18-PA3-Pad25)",
+   "unconnected-(U18-PA8-Pad67)",
+   "unconnected-(U18-PA9-Pad68)",
+   "unconnected-(U18-PB0-Pad34)",
+   "unconnected-(U18-PB1-Pad35)",
+   "unconnected-(U18-PB10-Pad46)",
+   "unconnected-(U18-PB11-Pad47)",
+   "unconnected-(U18-PB2-Pad36)",
+   "unconnected-(U18-PB3-Pad89)",
+   "unconnected-(U18-PB4-Pad90)",
+   "unconnected-(U18-PB9-Pad96)",
+   "unconnected-(U18-PC0-Pad15)",
+   "unconnected-(U18-PC1-Pad16)",
+   "unconnected-(U18-PC10-Pad78)",
+   "unconnected-(U18-PC11-Pad79)",
+   "unconnected-(U18-PC12-Pad80)",
+   "unconnected-(U18-PC13-Pad7)",
+   "unconnected-(U18-PC14-Pad8)",
+   "unconnected-(U18-PC15-Pad9)",
+   "unconnected-(U18-PC2_C-Pad17)",
+   "unconnected-(U18-PC3_C-Pad18)",
+   "unconnected-(U18-PC4-Pad32)",
+   "unconnected-(U18-PC5-Pad33)",
+   "unconnected-(U18-PC6-Pad63)",
+   "unconnected-(U18-PC7-Pad64)",
+   "unconnected-(U18-PC8-Pad65)",
+   "unconnected-(U18-PC9-Pad66)",
+   "unconnected-(U18-PD10-Pad57)",
+   "unconnected-(U18-PD11-Pad58)",
+   "unconnected-(U18-PD12-Pad59)",
+   "unconnected-(U18-PD13-Pad60)",
+   "unconnected-(U18-PD14-Pad61)",
+   "unconnected-(U18-PD15-Pad62)",
+   "unconnected-(U18-PD2-Pad83)",
+   "unconnected-(U18-PD3-Pad84)",
+   "unconnected-(U18-PD4-Pad85)",
+   "unconnected-(U18-PD7-Pad88)",
+   "unconnected-(U18-PE10-Pad40)",
+   "unconnected-(U18-PE11-Pad41)",
+   "unconnected-(U18-PE12-Pad42)",
+   "unconnected-(U18-PE13-Pad43)",
+   "unconnected-(U18-PE14-Pad44)",
+   "unconnected-(U18-PE15-Pad45)",
+   "unconnected-(U18-PE4-Pad3)",
+   "unconnected-(U18-PE5-Pad4)",
+   "unconnected-(U18-PE6-Pad5)",
+   "unconnected-(U18-PE7-Pad37)",
+   "unconnected-(U18-PE8-Pad38)",
+   "unconnected-(U18-PE9-Pad39)"
+  ]
+ },
+ {
+  "ref": "U10",
+  "val": "LM66100",
+  "fp": "SOT-363_SC-70-6",
+  "w": 2.95,
+  "h": 2.51,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+1V8",
+   "GND",
+   "LDO_A",
+   "unconnected-(U10-NC-Pad4)",
+   "unconnected-(U10-ST-Pad5)"
+  ]
+ },
+ {
+  "ref": "R59",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_SCL",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C19",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R63",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "BUS_CS"
+  ]
+ },
+ {
+  "ref": "U16",
+  "val": "LM66100",
+  "fp": "SOT-363_SC-70-6",
+  "w": 2.95,
+  "h": 2.51,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+1V8",
+   "GND",
+   "LDO_B",
+   "unconnected-(U16-NC-Pad4)",
+   "unconnected-(U16-ST-Pad5)"
+  ]
+ },
+ {
+  "ref": "U23",
+  "val": "TPS2553",
+  "fp": "SOT-23-6",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+3V3",
+   "B_ILIM",
+   "EN_B",
+   "GND",
+   "VMCU_B",
+   "unconnected-(U23-FAULT-Pad4)"
+  ]
+ },
+ {
+  "ref": "C51",
+  "val": "4.7u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C72",
+  "val": "27p",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_OSC_IN",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U45",
+  "val": "74LVC32",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "AB",
+   "AB_BC",
+   "BC",
+   "CA",
+   "CMD_OUT",
+   "GND",
+   "unconnected-(U45-3Y-Pad8)",
+   "unconnected-(U45-4Y-Pad11)"
+  ]
+ },
+ {
+  "ref": "C13",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C7",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "EF_B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R3",
+  "val": "88.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "OV_A",
+   "RTN_A"
+  ]
+ },
+ {
+  "ref": "C71",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_NRST",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U2",
+  "val": "INA226",
+  "fp": "INA226AIDGSR",
+  "w": 6.86,
+  "h": 3.55,
+  "cx": -0.27,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "BUS_SCL",
+   "BUS_SDA",
+   "EF_A",
+   "GND",
+   "VP_A",
+   "unconnected-(U2-ALERT-Pad3)"
+  ]
+ },
+ {
+  "ref": "C22",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "LDO_A"
+  ]
+ },
+ {
+  "ref": "C38",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R37",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "CMD_B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R26",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "CMD_A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R17",
+  "val": "31.6k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3B",
+   "FB_3V3B"
+  ]
+ },
+ {
+  "ref": "U35",
+  "val": "74LVC125A",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "A_PCS",
+   "A_PMOSI",
+   "A_PSCK",
+   "BUS_CS",
+   "BUS_MOSI",
+   "BUS_SCK",
+   "GND",
+   "KILL_A",
+   "unconnected-(U35-4Y-Pad11)"
+  ]
+ },
+ {
+  "ref": "C58",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C60",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C10",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_A"
+  ]
+ },
+ {
+  "ref": "R29",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_MCS",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C94",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C39",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+1V8",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C101",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C3",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "EF_A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R16",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "FB_5B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C81",
+  "val": "2.2u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_VCAP2",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R11",
+  "val": "52.3k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5A",
+   "FB_5A"
+  ]
+ },
+ {
+  "ref": "C21",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C69",
+  "val": "4.7u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C17",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BST_3V3A",
+   "SW_3V3A"
+  ]
+ },
+ {
+  "ref": "C77",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C67",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C80",
+  "val": "2.2u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_VCAP1",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C57",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "R41",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_RXP",
+   "C_TXN"
+  ]
+ },
+ {
+  "ref": "C20",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U25",
+  "val": "TPS3828-33",
+  "fp": "SOT-23-5",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "B_NRST",
+   "B_WDI",
+   "GND",
+   "VMCU_B",
+   "unconnected-(U25-MR-Pad3)"
+  ]
+ },
+ {
+  "ref": "C59",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "R55",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BUS_MISO",
+   "B_PMISO"
+  ]
+ },
+ {
+  "ref": "C103",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C92",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C74",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "R65",
+  "val": "120 DNP",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "CANB_H",
+   "CANB_L"
+  ]
+ },
+ {
+  "ref": "C33",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U31",
+  "val": "TPS3828-33",
+  "fp": "SOT-23-5",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "C_NRST",
+   "C_WDI",
+   "GND",
+   "VMCU_C",
+   "unconnected-(U31-MR-Pad3)"
+  ]
+ },
+ {
+  "ref": "L2",
+  "val": "4.7uH",
+  "fp": "L_Bourns_SRN6045TA",
+  "w": 7.05,
+  "h": 6.55,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3A",
+   "SW_3V3A"
+  ]
+ },
+ {
+  "ref": "C35",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R40",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_MCS",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C97",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C79",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "R2",
+  "val": "127k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "OV_A",
+   "UV_A"
+  ]
+ },
+ {
+  "ref": "C41",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "U22",
+  "val": "TCAN330",
+  "fp": "SOIC-8_3.9x4.9mm_P1.27mm",
+  "w": 7.45,
+  "h": 5.58,
+  "cx": 0.0,
+  "cy": -0.07,
+  "nets": [
+   "A_C2RX",
+   "A_C2TX",
+   "CANB_H",
+   "CANB_L",
+   "GND",
+   "KILL_A",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C50",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "R13",
+  "val": "31.6k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3A",
+   "FB_3V3A"
+  ]
+ },
+ {
+  "ref": "L1",
+  "val": "6.8uH",
+  "fp": "L_Bourns_SRN6045TA",
+  "w": 7.05,
+  "h": 6.55,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5A",
+   "SW_5A"
+  ]
+ },
+ {
+  "ref": "L3",
+  "val": "6.8uH",
+  "fp": "L_Bourns_SRN6045TA",
+  "w": 7.05,
+  "h": 6.55,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5B",
+   "SW_5B"
+  ]
+ },
+ {
+  "ref": "U4",
+  "val": "INA226",
+  "fp": "INA226AIDGSR",
+  "w": 6.86,
+  "h": 3.55,
+  "cx": -0.27,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "BUS_SCL",
+   "BUS_SDA",
+   "EF_B",
+   "GND",
+   "VP_B",
+   "unconnected-(U4-ALERT-Pad3)"
+  ]
+ },
+ {
+  "ref": "U26",
+  "val": "MR25H40",
+  "fp": "DFN-8-1EP_6x5mm_P1.27mm_EP2x2mm",
+  "w": 7.91,
+  "h": 5.71,
+  "cx": -0.23,
+  "cy": -0.03,
+  "nets": [
+   "B_MCS",
+   "B_MMISO",
+   "B_MMOSI",
+   "B_MSCK",
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "U42",
+  "val": "74LVC00",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "EN_B",
+   "EN_C",
+   "GND",
+   "KILL_A",
+   "KILL_B",
+   "KILL_C",
+   "OE_B_N",
+   "OE_C_N"
+  ]
+ },
+ {
+  "ref": "U40",
+  "val": "TCA9517A",
+  "fp": "TCA9517ADGKR",
+  "w": 6.9,
+  "h": 3.59,
+  "cx": -0.25,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "BUS_SCL",
+   "BUS_SDA",
+   "C_SCL",
+   "C_SDA",
+   "DRV_C",
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "U14",
+  "val": "LM66100",
+  "fp": "SOT-363_SC-70-6",
+  "w": 2.95,
+  "h": 2.51,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+3V3",
+   "BK_3V3B",
+   "GND",
+   "unconnected-(U14-NC-Pad4)",
+   "unconnected-(U14-ST-Pad5)"
+  ]
+ },
+ {
+  "ref": "C37",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+5V",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C52",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C34",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C90",
+  "val": "27p",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_OSC_IN",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R21",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_VOTE_N",
+   "VA_B"
+  ]
+ },
+ {
+  "ref": "R45",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_VOTE_P",
+   "VC_B"
+  ]
+ },
+ {
+  "ref": "R52",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_PMISO",
+   "BUS_MISO"
+  ]
+ },
+ {
+  "ref": "J4",
+  "val": "SWD C",
+  "fp": "PinHeader_1x05_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 13.75,
+  "cx": 0.0,
+  "cy": 5.08,
+  "nets": [
+   "C_NRST",
+   "C_SWCLK",
+   "C_SWDIO",
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C18",
+  "val": "10n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "SS_3V3A"
+  ]
+ },
+ {
+  "ref": "C44",
+  "val": "2.2u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_VCAP1",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C105",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R1",
+  "val": "787k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "UV_A",
+   "VIN"
+  ]
+ },
+ {
+  "ref": "C61",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "R25",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_CMD",
+   "CMD_A"
+  ]
+ },
+ {
+  "ref": "U30",
+  "val": "STM32H743VI",
+  "fp": "LQFP-100_14x14mm_P0.5mm",
+  "w": 17.51,
+  "h": 17.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_BOOT0",
+   "C_C1RX",
+   "C_C1TX",
+   "C_C2RX",
+   "C_C2TX",
+   "C_CMD",
+   "C_MCS",
+   "C_MMISO",
+   "C_MMOSI",
+   "C_MSCK",
+   "C_NRST",
+   "C_OSC_IN",
+   "C_OSC_OUT",
+   "C_PCS",
+   "C_PMISO",
+   "C_PMOSI",
+   "C_PSCK",
+   "C_RXN",
+   "C_RXP",
+   "C_SCL",
+   "C_SDA",
+   "C_SWCLK",
+   "C_SWDIO",
+   "C_TXN",
+   "C_TXP",
+   "C_VCAP1",
+   "C_VCAP2",
+   "C_VOTE_N",
+   "C_VOTE_P",
+   "C_WDI",
+   "GND",
+   "VMCU_C",
+   "unconnected-(U30-PA0-Pad22)",
+   "unconnected-(U30-PA1-Pad23)",
+   "unconnected-(U30-PA10-Pad69)",
+   "unconnected-(U30-PA11-Pad70)",
+   "unconnected-(U30-PA12-Pad71)",
+   "unconnected-(U30-PA15-Pad77)",
+   "unconnected-(U30-PA2-Pad24)",
+   "unconnected-(U30-PA3-Pad25)",
+   "unconnected-(U30-PA8-Pad67)",
+   "unconnected-(U30-PA9-Pad68)",
+   "unconnected-(U30-PB0-Pad34)",
+   "unconnected-(U30-PB1-Pad35)",
+   "unconnected-(U30-PB10-Pad46)",
+   "unconnected-(U30-PB11-Pad47)",
+   "unconnected-(U30-PB2-Pad36)",
+   "unconnected-(U30-PB3-Pad89)",
+   "unconnected-(U30-PB4-Pad90)",
+   "unconnected-(U30-PB9-Pad96)",
+   "unconnected-(U30-PC0-Pad15)",
+   "unconnected-(U30-PC1-Pad16)",
+   "unconnected-(U30-PC10-Pad78)",
+   "unconnected-(U30-PC11-Pad79)",
+   "unconnected-(U30-PC12-Pad80)",
+   "unconnected-(U30-PC13-Pad7)",
+   "unconnected-(U30-PC14-Pad8)",
+   "unconnected-(U30-PC15-Pad9)",
+   "unconnected-(U30-PC2_C-Pad17)",
+   "unconnected-(U30-PC3_C-Pad18)",
+   "unconnected-(U30-PC4-Pad32)",
+   "unconnected-(U30-PC5-Pad33)",
+   "unconnected-(U30-PC6-Pad63)",
+   "unconnected-(U30-PC7-Pad64)",
+   "unconnected-(U30-PC8-Pad65)",
+   "unconnected-(U30-PC9-Pad66)",
+   "unconnected-(U30-PD10-Pad57)",
+   "unconnected-(U30-PD11-Pad58)",
+   "unconnected-(U30-PD12-Pad59)",
+   "unconnected-(U30-PD13-Pad60)",
+   "unconnected-(U30-PD14-Pad61)",
+   "unconnected-(U30-PD15-Pad62)",
+   "unconnected-(U30-PD2-Pad83)",
+   "unconnected-(U30-PD3-Pad84)",
+   "unconnected-(U30-PD4-Pad85)",
+   "unconnected-(U30-PD7-Pad88)",
+   "unconnected-(U30-PE10-Pad40)",
+   "unconnected-(U30-PE11-Pad41)",
+   "unconnected-(U30-PE12-Pad42)",
+   "unconnected-(U30-PE13-Pad43)",
+   "unconnected-(U30-PE14-Pad44)",
+   "unconnected-(U30-PE15-Pad45)",
+   "unconnected-(U30-PE4-Pad3)",
+   "unconnected-(U30-PE5-Pad4)",
+   "unconnected-(U30-PE6-Pad5)",
+   "unconnected-(U30-PE7-Pad37)",
+   "unconnected-(U30-PE8-Pad38)",
+   "unconnected-(U30-PE9-Pad39)"
+  ]
+ },
+ {
+  "ref": "C62",
+  "val": "2.2u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_VCAP1",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C12",
+  "val": "10n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "SS_5A"
+  ]
+ },
+ {
+  "ref": "R58",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BUS_MISO",
+   "C_PMISO"
+  ]
+ },
+ {
+  "ref": "R31",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_RXN",
+   "B_TXP"
+  ]
+ },
+ {
+  "ref": "R7",
+  "val": "127k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "OV_B",
+   "UV_B"
+  ]
+ },
+ {
+  "ref": "C28",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5B",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C78",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U5",
+  "val": "TPS62933",
+  "fp": "SOT-583-8",
+  "w": 2.69,
+  "h": 2.83,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "BST_5A",
+   "FB_5A",
+   "GND",
+   "SS_5A",
+   "SW_5A",
+   "VP_A",
+   "unconnected-(U5-EN-Pad2)",
+   "unconnected-(U5-RT-Pad1)"
+  ]
+ },
+ {
+  "ref": "C15",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_A"
+  ]
+ },
+ {
+  "ref": "U39",
+  "val": "74LVC125A",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "BUS_CS",
+   "BUS_MOSI",
+   "BUS_SCK",
+   "C_PCS",
+   "C_PMOSI",
+   "C_PSCK",
+   "GND",
+   "OE_C_N",
+   "unconnected-(U39-4Y-Pad11)"
+  ]
+ },
+ {
+  "ref": "C95",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C25",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BST_5B",
+   "SW_5B"
+  ]
+ },
+ {
+  "ref": "R46",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VC_B"
+  ]
+ },
+ {
+  "ref": "C70",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "U28",
+  "val": "TCAN330",
+  "fp": "SOIC-8_3.9x4.9mm_P1.27mm",
+  "w": 7.45,
+  "h": 5.58,
+  "cx": 0.0,
+  "cy": -0.07,
+  "nets": [
+   "B_C2RX",
+   "B_C2TX",
+   "CANB_H",
+   "CANB_L",
+   "GND",
+   "KILL_B",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C86",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "U43",
+  "val": "74LVC00",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "DRV_B",
+   "DRV_C",
+   "GND",
+   "OE_B_N",
+   "OE_C_N",
+   "unconnected-(U43-3Y-Pad8)",
+   "unconnected-(U43-4Y-Pad11)"
+  ]
+ },
+ {
+  "ref": "U11",
+  "val": "TPS62933",
+  "fp": "SOT-583-8",
+  "w": 2.69,
+  "h": 2.83,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "BST_5B",
+   "FB_5B",
+   "GND",
+   "SS_5B",
+   "SW_5B",
+   "VP_B",
+   "unconnected-(U11-EN-Pad2)",
+   "unconnected-(U11-RT-Pad1)"
+  ]
+ },
+ {
+  "ref": "C26",
+  "val": "10n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "SS_5B"
+  ]
+ },
+ {
+  "ref": "R42",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_RXN",
+   "C_TXP"
+  ]
+ },
+ {
+  "ref": "U38",
+  "val": "TCA9517A",
+  "fp": "TCA9517ADGKR",
+  "w": 6.9,
+  "h": 3.59,
+  "cx": -0.25,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "BUS_SCL",
+   "BUS_SDA",
+   "B_SCL",
+   "B_SDA",
+   "DRV_B",
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "U36",
+  "val": "TCA9517A",
+  "fp": "TCA9517ADGKR",
+  "w": 6.9,
+  "h": 3.59,
+  "cx": -0.25,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "A_SCL",
+   "A_SDA",
+   "BUS_SCL",
+   "BUS_SDA",
+   "EN_A",
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "R62",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "BUS_SDA"
+  ]
+ },
+ {
+  "ref": "U6",
+  "val": "LM66100",
+  "fp": "SOT-363_SC-70-6",
+  "w": 2.95,
+  "h": 2.51,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+5V",
+   "BK_5A",
+   "GND",
+   "unconnected-(U6-NC-Pad4)",
+   "unconnected-(U6-ST-Pad5)"
+  ]
+ },
+ {
+  "ref": "U27",
+  "val": "TCAN330",
+  "fp": "SOIC-8_3.9x4.9mm_P1.27mm",
+  "w": 7.45,
+  "h": 5.58,
+  "cx": 0.0,
+  "cy": -0.07,
+  "nets": [
+   "B_C1RX",
+   "B_C1TX",
+   "CANA_H",
+   "CANA_L",
+   "GND",
+   "KILL_B",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C55",
+  "val": "27p",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_OSC_OUT",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C36",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "LDO_B"
+  ]
+ },
+ {
+  "ref": "C40",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C107",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U32",
+  "val": "MR25H40",
+  "fp": "DFN-8-1EP_6x5mm_P1.27mm_EP2x2mm",
+  "w": 7.91,
+  "h": 5.71,
+  "cx": -0.23,
+  "cy": -0.03,
+  "nets": [
+   "C_MCS",
+   "C_MMISO",
+   "C_MMOSI",
+   "C_MSCK",
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C68",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "R6",
+  "val": "787k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "UV_B",
+   "VIN"
+  ]
+ },
+ {
+  "ref": "U37",
+  "val": "74LVC125A",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "BUS_CS",
+   "BUS_MOSI",
+   "BUS_SCK",
+   "B_PCS",
+   "B_PMOSI",
+   "B_PSCK",
+   "GND",
+   "OE_B_N",
+   "unconnected-(U37-4Y-Pad11)"
+  ]
+ },
+ {
+  "ref": "R22",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VA_B"
+  ]
+ },
+ {
+  "ref": "R4",
+  "val": "12k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "ILIM_A",
+   "RTN_A"
+  ]
+ },
+ {
+  "ref": "R66",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "CMD_OUT",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R57",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_SDA",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "J8",
+  "val": "CRITICAL CMD",
+  "fp": "PinHeader_1x02_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 6.14,
+  "cx": 0.0,
+  "cy": 1.27,
+  "nets": [
+   "CMD_OUT",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C66",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "U24",
+  "val": "STM32H743VI",
+  "fp": "LQFP-100_14x14mm_P0.5mm",
+  "w": 17.51,
+  "h": 17.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_BOOT0",
+   "B_C1RX",
+   "B_C1TX",
+   "B_C2RX",
+   "B_C2TX",
+   "B_CMD",
+   "B_MCS",
+   "B_MMISO",
+   "B_MMOSI",
+   "B_MSCK",
+   "B_NRST",
+   "B_OSC_IN",
+   "B_OSC_OUT",
+   "B_PCS",
+   "B_PMISO",
+   "B_PMOSI",
+   "B_PSCK",
+   "B_RXN",
+   "B_RXP",
+   "B_SCL",
+   "B_SDA",
+   "B_SWCLK",
+   "B_SWDIO",
+   "B_TXN",
+   "B_TXP",
+   "B_VCAP1",
+   "B_VCAP2",
+   "B_VOTE_N",
+   "B_VOTE_P",
+   "B_WDI",
+   "GND",
+   "VMCU_B",
+   "unconnected-(U24-PA0-Pad22)",
+   "unconnected-(U24-PA1-Pad23)",
+   "unconnected-(U24-PA10-Pad69)",
+   "unconnected-(U24-PA11-Pad70)",
+   "unconnected-(U24-PA12-Pad71)",
+   "unconnected-(U24-PA15-Pad77)",
+   "unconnected-(U24-PA2-Pad24)",
+   "unconnected-(U24-PA3-Pad25)",
+   "unconnected-(U24-PA8-Pad67)",
+   "unconnected-(U24-PA9-Pad68)",
+   "unconnected-(U24-PB0-Pad34)",
+   "unconnected-(U24-PB1-Pad35)",
+   "unconnected-(U24-PB10-Pad46)",
+   "unconnected-(U24-PB11-Pad47)",
+   "unconnected-(U24-PB2-Pad36)",
+   "unconnected-(U24-PB3-Pad89)",
+   "unconnected-(U24-PB4-Pad90)",
+   "unconnected-(U24-PB9-Pad96)",
+   "unconnected-(U24-PC0-Pad15)",
+   "unconnected-(U24-PC1-Pad16)",
+   "unconnected-(U24-PC10-Pad78)",
+   "unconnected-(U24-PC11-Pad79)",
+   "unconnected-(U24-PC12-Pad80)",
+   "unconnected-(U24-PC13-Pad7)",
+   "unconnected-(U24-PC14-Pad8)",
+   "unconnected-(U24-PC15-Pad9)",
+   "unconnected-(U24-PC2_C-Pad17)",
+   "unconnected-(U24-PC3_C-Pad18)",
+   "unconnected-(U24-PC4-Pad32)",
+   "unconnected-(U24-PC5-Pad33)",
+   "unconnected-(U24-PC6-Pad63)",
+   "unconnected-(U24-PC7-Pad64)",
+   "unconnected-(U24-PC8-Pad65)",
+   "unconnected-(U24-PC9-Pad66)",
+   "unconnected-(U24-PD10-Pad57)",
+   "unconnected-(U24-PD11-Pad58)",
+   "unconnected-(U24-PD12-Pad59)",
+   "unconnected-(U24-PD13-Pad60)",
+   "unconnected-(U24-PD14-Pad61)",
+   "unconnected-(U24-PD15-Pad62)",
+   "unconnected-(U24-PD2-Pad83)",
+   "unconnected-(U24-PD3-Pad84)",
+   "unconnected-(U24-PD4-Pad85)",
+   "unconnected-(U24-PD7-Pad88)",
+   "unconnected-(U24-PE10-Pad40)",
+   "unconnected-(U24-PE11-Pad41)",
+   "unconnected-(U24-PE12-Pad42)",
+   "unconnected-(U24-PE13-Pad43)",
+   "unconnected-(U24-PE14-Pad44)",
+   "unconnected-(U24-PE15-Pad45)",
+   "unconnected-(U24-PE4-Pad3)",
+   "unconnected-(U24-PE5-Pad4)",
+   "unconnected-(U24-PE6-Pad5)",
+   "unconnected-(U24-PE7-Pad37)",
+   "unconnected-(U24-PE8-Pad38)",
+   "unconnected-(U24-PE9-Pad39)"
+  ]
+ },
+ {
+  "ref": "C100",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R47",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "CMD_C",
+   "C_CMD"
+  ]
+ },
+ {
+  "ref": "C46",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "R34",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_VOTE_P",
+   "VB_A"
+  ]
+ },
+ {
+  "ref": "U29",
+  "val": "TPS2553",
+  "fp": "SOT-23-6",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+3V3",
+   "C_ILIM",
+   "EN_C",
+   "GND",
+   "VMCU_C",
+   "unconnected-(U29-FAULT-Pad4)"
+  ]
+ },
+ {
+  "ref": "C63",
+  "val": "2.2u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_VCAP2",
+   "GND"
+  ]
+ },
+ {
+  "ref": "L4",
+  "val": "4.7uH",
+  "fp": "L_Bourns_SRN6045TA",
+  "w": 7.05,
+  "h": 6.55,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_3V3B",
+   "SW_3V3B"
+  ]
+ },
+ {
+  "ref": "R38",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_ILIM",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C83",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "Y1",
+  "val": "8MHz",
+  "fp": "Crystal_SMD_Abracon_ABM3-2Pin_5.0x3.2mm",
+  "w": 6.59,
+  "h": 4.25,
+  "cx": -0.02,
+  "cy": 0.0,
+  "nets": [
+   "A_OSC_IN",
+   "A_OSC_OUT"
+  ]
+ },
+ {
+  "ref": "C47",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "R30",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "B_TXN",
+   "C_RXP"
+  ]
+ },
+ {
+  "ref": "R43",
+  "val": "1k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_VOTE_N",
+   "VC_A"
+  ]
+ },
+ {
+  "ref": "U44",
+  "val": "74LVC08",
+  "fp": "TSSOP-14_4.4x5mm_P0.65mm",
+  "w": 7.75,
+  "h": 5.71,
+  "cx": 0.0,
+  "cy": -0.08,
+  "nets": [
+   "+3V3",
+   "AB",
+   "BC",
+   "CA",
+   "CMD_A",
+   "CMD_B",
+   "CMD_C",
+   "GND",
+   "unconnected-(U44-4Y-Pad11)"
+  ]
+ },
+ {
+  "ref": "R44",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VC_A"
+  ]
+ },
+ {
+  "ref": "U33",
+  "val": "TCAN330",
+  "fp": "SOIC-8_3.9x4.9mm_P1.27mm",
+  "w": 7.45,
+  "h": 5.58,
+  "cx": 0.0,
+  "cy": -0.07,
+  "nets": [
+   "CANA_H",
+   "CANA_L",
+   "C_C1RX",
+   "C_C1TX",
+   "GND",
+   "KILL_C",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "R61",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "BUS_SCL"
+  ]
+ },
+ {
+  "ref": "R50",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_BOOT0",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C4",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "D1",
+  "val": "SMBJ15CA",
+  "fp": "D_SMB",
+  "w": 7.39,
+  "h": 4.55,
+  "cx": -0.02,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VIN"
+  ]
+ },
+ {
+  "ref": "Y3",
+  "val": "8MHz",
+  "fp": "Crystal_SMD_Abracon_ABM3-2Pin_5.0x3.2mm",
+  "w": 6.59,
+  "h": 4.25,
+  "cx": -0.02,
+  "cy": 0.0,
+  "nets": [
+   "C_OSC_IN",
+   "C_OSC_OUT"
+  ]
+ },
+ {
+  "ref": "C16",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VP_A"
+  ]
+ },
+ {
+  "ref": "C14",
+  "val": "22u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BK_5A",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R54",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_SDA",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C2",
+  "val": "1u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VIN"
+  ]
+ },
+ {
+  "ref": "C75",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C87",
+  "val": "4.7u",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "R60",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_SDA",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "J6",
+  "val": "CAN B",
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "w": 3.59,
+  "h": 8.67,
+  "cx": 0.0,
+  "cy": 2.54,
+  "nets": [
+   "CANB_H",
+   "CANB_L",
+   "GND"
+  ]
+ },
+ {
+  "ref": "U17",
+  "val": "TPS2553",
+  "fp": "SOT-23-6",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+3V3",
+   "A_ILIM",
+   "EN_A",
+   "GND",
+   "VMCU_A",
+   "unconnected-(U17-FAULT-Pad4)"
+  ]
+ },
+ {
+  "ref": "C84",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C96",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "U21",
+  "val": "TCAN330",
+  "fp": "SOIC-8_3.9x4.9mm_P1.27mm",
+  "w": 7.45,
+  "h": 5.58,
+  "cx": 0.0,
+  "cy": -0.07,
+  "nets": [
+   "A_C1RX",
+   "A_C1TX",
+   "CANA_H",
+   "CANA_L",
+   "GND",
+   "KILL_A",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "R28",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_BOOT0",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R9",
+  "val": "12k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "ILIM_B",
+   "RTN_B"
+  ]
+ },
+ {
+  "ref": "R53",
+  "val": "4.7k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_SCL",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "U15",
+  "val": "TLV75518P",
+  "fp": "SOT-23-5",
+  "w": 4.15,
+  "h": 3.62,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+3V3",
+   "GND",
+   "LDO_B",
+   "unconnected-(U15-NC-Pad4)"
+  ]
+ },
+ {
+  "ref": "U12",
+  "val": "LM66100",
+  "fp": "SOT-363_SC-70-6",
+  "w": 2.95,
+  "h": 2.51,
+  "cx": 0.0,
+  "cy": -0.09,
+  "nets": [
+   "+5V",
+   "BK_5B",
+   "GND",
+   "unconnected-(U12-NC-Pad4)",
+   "unconnected-(U12-ST-Pad5)"
+  ]
+ },
+ {
+  "ref": "C99",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_B"
+  ]
+ },
+ {
+  "ref": "C104",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "+3V3",
+   "GND"
+  ]
+ },
+ {
+  "ref": "R5",
+  "val": "50m 1%",
+  "fp": "R_1206_3216Metric",
+  "w": 4.61,
+  "h": 2.31,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "EF_A",
+   "VP_A"
+  ]
+ },
+ {
+  "ref": "C11",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BST_5A",
+   "SW_5A"
+  ]
+ },
+ {
+  "ref": "C76",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "U3",
+  "val": "TPS26600",
+  "fp": "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias",
+  "w": 8.22,
+  "h": 5.59,
+  "cx": -0.19,
+  "cy": 0.0,
+  "nets": [
+   "DVDT_B",
+   "EF_B",
+   "GND",
+   "ILIM_B",
+   "OV_B",
+   "RTN_B",
+   "UV_B",
+   "VIN",
+   "unconnected-(U3-FLT-Pad14)",
+   "unconnected-(U3-IMON-Pad10)",
+   "unconnected-(U3-MODE-Pad6)",
+   "unconnected-(U3-NC-Pad13)",
+   "unconnected-(U3-NC-Pad4)",
+   "unconnected-(U3-SHDN-Pad7)"
+  ]
+ },
+ {
+  "ref": "C43",
+  "val": "10u",
+  "fp": "C_1206_3216Metric",
+  "w": 4.65,
+  "h": 2.35,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_A"
+  ]
+ },
+ {
+  "ref": "C93",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "R51",
+  "val": "10k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_MCS",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "R49",
+  "val": "100k",
+  "fp": "R_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "C_ILIM",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C53",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "A_NRST",
+   "GND"
+  ]
+ },
+ {
+  "ref": "C31",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "BST_3V3B",
+   "SW_3V3B"
+  ]
+ },
+ {
+  "ref": "C102",
+  "val": "100n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "GND",
+   "VMCU_C"
+  ]
+ },
+ {
+  "ref": "C5",
+  "val": "10n",
+  "fp": "C_0603_1608Metric",
+  "w": 3.01,
+  "h": 1.51,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": [
+   "DVDT_B",
+   "RTN_B"
+  ]
+ },
+ {
+  "ref": "H3",
+  "val": "M3",
+  "fp": "MountingHole_3.2mm_M3",
+  "w": 6.95,
+  "h": 6.95,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": []
+ },
+ {
+  "ref": "H4",
+  "val": "M3",
+  "fp": "MountingHole_3.2mm_M3",
+  "w": 6.95,
+  "h": 6.95,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": []
+ },
+ {
+  "ref": "H1",
+  "val": "M3",
+  "fp": "MountingHole_3.2mm_M3",
+  "w": 6.95,
+  "h": 6.95,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": []
+ },
+ {
+  "ref": "H2",
+  "val": "M3",
+  "fp": "MountingHole_3.2mm_M3",
+  "w": 6.95,
+  "h": 6.95,
+  "cx": 0.0,
+  "cy": 0.0,
+  "nets": []
+ }
+]

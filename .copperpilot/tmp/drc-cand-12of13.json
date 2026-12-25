@@ -1,0 +1,1154 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T11:09:15",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.1",
+    "schematic_parity": [],
+    "source": "OrbitCore-TMR.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SW_3V3A] on F.Cu, length 1.5267 mm",
+                    "pos": {
+                        "x": 39.425,
+                        "y": 18.5
+                    },
+                    "uuid": "48e12cba-b045-4ca4-a9ec-fceb24992717"
+                },
+                {
+                    "description": "Pad 5 [SW_3V3A] of U7 on F.Cu",
+                    "pos": {
+                        "x": 35.74,
+                        "y": 18.75
+                    },
+                    "uuid": "e1449502-31a8-4cc1-8955-190ae8ad68d5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 53.385,
+                        "y": 33.98
+                    },
+                    "uuid": "abb6ddc5-8e0b-49b4-b88f-4a25463cab8f"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 53.385,
+                        "y": 33.98
+                    },
+                    "uuid": "abb6ddc5-8e0b-49b4-b88f-4a25463cab8f"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 53.385,
+                        "y": 33.98
+                    },
+                    "uuid": "abb6ddc5-8e0b-49b4-b88f-4a25463cab8f"
+                },
+                {
+                    "description": "Zone [VMCU_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 26.0
+                    },
+                    "uuid": "e3d7914a-c6f8-4596-976c-2db169a49e8e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 53.385,
+                        "y": 33.98
+                    },
+                    "uuid": "abb6ddc5-8e0b-49b4-b88f-4a25463cab8f"
+                },
+                {
+                    "description": "Zone [VMCU_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 26.0
+                    },
+                    "uuid": "e3d7914a-c6f8-4596-976c-2db169a49e8e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.65,
+                        "y": 17.0
+                    },
+                    "uuid": "d6a187bd-2540-41a2-bd9f-13dce4960e7e"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.65,
+                        "y": 17.0
+                    },
+                    "uuid": "d6a187bd-2540-41a2-bd9f-13dce4960e7e"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.65,
+                        "y": 17.0
+                    },
+                    "uuid": "d6a187bd-2540-41a2-bd9f-13dce4960e7e"
+                },
+                {
+                    "description": "Zone [VP_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 5.0
+                    },
+                    "uuid": "812e134b-cd8a-4c02-88c2-0b0c98fe49be"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.65,
+                        "y": 17.0
+                    },
+                    "uuid": "d6a187bd-2540-41a2-bd9f-13dce4960e7e"
+                },
+                {
+                    "description": "Zone [VP_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 5.0
+                    },
+                    "uuid": "812e134b-cd8a-4c02-88c2-0b0c98fe49be"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 27.95,
+                        "y": 18.3
+                    },
+                    "uuid": "e1ec1fa7-ad6e-470c-bdfc-a37fa33b622e"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 27.95,
+                        "y": 18.3
+                    },
+                    "uuid": "e1ec1fa7-ad6e-470c-bdfc-a37fa33b622e"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 27.95,
+                        "y": 18.3
+                    },
+                    "uuid": "e1ec1fa7-ad6e-470c-bdfc-a37fa33b622e"
+                },
+                {
+                    "description": "Zone [VP_A] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 5.0
+                    },
+                    "uuid": "fc9079d1-867d-47f6-a099-6bd1e5906bc7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 27.95,
+                        "y": 18.3
+                    },
+                    "uuid": "e1ec1fa7-ad6e-470c-bdfc-a37fa33b622e"
+                },
+                {
+                    "description": "Zone [VP_A] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 5.0
+                    },
+                    "uuid": "fc9079d1-867d-47f6-a099-6bd1e5906bc7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power_High' clearance 0.2000 mm; actual 0.1183 mm)",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 8.7681 mm",
+                    "pos": {
+                        "x": 27.95,
+                        "y": 18.3
+                    },
+                    "uuid": "1b53e5b1-f3b3-4c66-a47e-f844bb915371"
+                },
+                {
+                    "description": "Via [BUS_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.5602,
+                        "y": 24.5371
+                    },
+                    "uuid": "709dff38-9b91-48e3-b6f9-1605f608fcde"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power_High' clearance 0.2000 mm; actual 0.1664 mm)",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 0.5303 mm",
+                    "pos": {
+                        "x": 54.135,
+                        "y": 35.98
+                    },
+                    "uuid": "94b64727-3173-45bb-921a-7cf083ddad84"
+                },
+                {
+                    "description": "Via [B_SWCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.7103,
+                        "y": 35.825
+                    },
+                    "uuid": "fe01dc4c-ad98-4252-ab40-132a885b034d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power_High' clearance 0.2000 mm; actual 0.1800 mm)",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.6250 mm",
+                    "pos": {
+                        "x": 54.51,
+                        "y": 36.355
+                    },
+                    "uuid": "99c7e10c-5f50-44db-8ae9-818cb2ede2aa"
+                },
+                {
+                    "description": "Via [B_SWCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.7103,
+                        "y": 35.825
+                    },
+                    "uuid": "fe01dc4c-ad98-4252-ab40-132a885b034d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power_High' clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "Track [+3V3] on F.Cu, length 2.3750 mm",
+                    "pos": {
+                        "x": 56.26,
+                        "y": 36.23
+                    },
+                    "uuid": "d21d5674-621b-428b-837a-d9e5147a21bc"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.07,
+                        "y": 36.775
+                    },
+                    "uuid": "df4726a2-7ce5-4b13-b4f4-b6e9f011e2a0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power_High' clearance 0.2000 mm; actual 0.1839 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.26,
+                        "y": 36.23
+                    },
+                    "uuid": "14c847f8-0896-4f2f-9e1d-7d381cf3f450"
+                },
+                {
+                    "description": "Track [+1V8] on B.Cu, length 10.5767 mm",
+                    "pos": {
+                        "x": 56.8439,
+                        "y": 26.6109
+                    },
+                    "uuid": "37decd1c-dc61-420b-99ad-3eb894906120"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 36.1,
+                        "y": 11.11
+                    },
+                    "uuid": "6f8e67b1-4c1f-4e5b-a5e4-7aec0903291b"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 36.1,
+                        "y": 11.11
+                    },
+                    "uuid": "6f8e67b1-4c1f-4e5b-a5e4-7aec0903291b"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 36.1,
+                        "y": 11.11
+                    },
+                    "uuid": "6f8e67b1-4c1f-4e5b-a5e4-7aec0903291b"
+                },
+                {
+                    "description": "Zone [VP_A] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 5.0
+                    },
+                    "uuid": "fc9079d1-867d-47f6-a099-6bd1e5906bc7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 36.1,
+                        "y": 11.11
+                    },
+                    "uuid": "6f8e67b1-4c1f-4e5b-a5e4-7aec0903291b"
+                },
+                {
+                    "description": "Zone [VP_A] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 5.0
+                    },
+                    "uuid": "fc9079d1-867d-47f6-a099-6bd1e5906bc7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.78,
+                        "y": 6.63
+                    },
+                    "uuid": "a4c1c6d4-15bb-4f6f-8835-231e3f9e87ce"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.78,
+                        "y": 6.63
+                    },
+                    "uuid": "a4c1c6d4-15bb-4f6f-8835-231e3f9e87ce"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.78,
+                        "y": 6.63
+                    },
+                    "uuid": "a4c1c6d4-15bb-4f6f-8835-231e3f9e87ce"
+                },
+                {
+                    "description": "Zone [VP_A] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 5.0
+                    },
+                    "uuid": "fc9079d1-867d-47f6-a099-6bd1e5906bc7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [FB_5A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.78,
+                        "y": 6.63
+                    },
+                    "uuid": "a4c1c6d4-15bb-4f6f-8835-231e3f9e87ce"
+                },
+                {
+                    "description": "Zone [VP_A] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 5.0
+                    },
+                    "uuid": "fc9079d1-867d-47f6-a099-6bd1e5906bc7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VMCU_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 39.105,
+                        "y": 39.74
+                    },
+                    "uuid": "1aee8adc-a105-45db-a246-4edb99529c76"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VMCU_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 39.105,
+                        "y": 39.74
+                    },
+                    "uuid": "1aee8adc-a105-45db-a246-4edb99529c76"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VMCU_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 39.105,
+                        "y": 41.42
+                    },
+                    "uuid": "50f69a34-6c1c-42bc-b37f-c7519668bebd"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VMCU_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 39.105,
+                        "y": 41.42
+                    },
+                    "uuid": "50f69a34-6c1c-42bc-b37f-c7519668bebd"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.26,
+                        "y": 36.23
+                    },
+                    "uuid": "14c847f8-0896-4f2f-9e1d-7d381cf3f450"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.26,
+                        "y": 36.23
+                    },
+                    "uuid": "14c847f8-0896-4f2f-9e1d-7d381cf3f450"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.26,
+                        "y": 36.23
+                    },
+                    "uuid": "14c847f8-0896-4f2f-9e1d-7d381cf3f450"
+                },
+                {
+                    "description": "Zone [VMCU_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 26.0
+                    },
+                    "uuid": "e3d7914a-c6f8-4596-976c-2db169a49e8e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.26,
+                        "y": 36.23
+                    },
+                    "uuid": "14c847f8-0896-4f2f-9e1d-7d381cf3f450"
+                },
+                {
+                    "description": "Zone [VMCU_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 26.0
+                    },
+                    "uuid": "e3d7914a-c6f8-4596-976c-2db169a49e8e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.95,
+                        "y": 15.6
+                    },
+                    "uuid": "527d9b75-8716-4aa3-951c-2d8b355ee21d"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.95,
+                        "y": 15.6
+                    },
+                    "uuid": "527d9b75-8716-4aa3-951c-2d8b355ee21d"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.95,
+                        "y": 15.6
+                    },
+                    "uuid": "527d9b75-8716-4aa3-951c-2d8b355ee21d"
+                },
+                {
+                    "description": "Zone [VP_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 5.0
+                    },
+                    "uuid": "812e134b-cd8a-4c02-88c2-0b0c98fe49be"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.95,
+                        "y": 15.6
+                    },
+                    "uuid": "527d9b75-8716-4aa3-951c-2d8b355ee21d"
+                },
+                {
+                    "description": "Zone [VP_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 5.0
+                    },
+                    "uuid": "812e134b-cd8a-4c02-88c2-0b0c98fe49be"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.368,
+                        "y": 17.5
+                    },
+                    "uuid": "5b310a33-0c56-4fc2-b75a-bccd2ae5fb67"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1005 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.368,
+                        "y": 17.5
+                    },
+                    "uuid": "5b310a33-0c56-4fc2-b75a-bccd2ae5fb67"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0036 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 34.95,
+                        "y": 29.9
+                    },
+                    "uuid": "6a321924-7b9f-4e5e-b5ae-123ffc02b404"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1286 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 34.95,
+                        "y": 29.9
+                    },
+                    "uuid": "6a321924-7b9f-4e5e-b5ae-123ffc02b404"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.493,
+                        "y": 17.5
+                    },
+                    "uuid": "81e32b2e-1849-4ebf-ad7b-d21468fafd38"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.493,
+                        "y": 17.5
+                    },
+                    "uuid": "81e32b2e-1849-4ebf-ad7b-d21468fafd38"
+                },
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 0.5
+                    },
+                    "uuid": "4adb1864-bd21-450a-8739-f8320e4134e3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'INA226_PadEntry_Neckdown' clearance 0.1300 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.493,
+                        "y": 17.5
+                    },
+                    "uuid": "81e32b2e-1849-4ebf-ad7b-d21468fafd38"
+                },
+                {
+                    "description": "Zone [VP_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 5.0
+                    },
+                    "uuid": "812e134b-cd8a-4c02-88c2-0b0c98fe49be"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.493,
+                        "y": 17.5
+                    },
+                    "uuid": "81e32b2e-1849-4ebf-ad7b-d21468fafd38"
+                },
+                {
+                    "description": "Zone [VP_B] on In2.Cu, priority 2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 5.0
+                    },
+                    "uuid": "812e134b-cd8a-4c02-88c2-0b0c98fe49be"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 34.977,
+                        "y": 30.05
+                    },
+                    "uuid": "178d33e6-bee8-4ac4-acd2-07abfd6c5b1b"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 34.95,
+                        "y": 29.9
+                    },
+                    "uuid": "6a321924-7b9f-4e5e-b5ae-123ffc02b404"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.368,
+                        "y": 17.32
+                    },
+                    "uuid": "36350966-2b11-4158-b9a9-177e6fce983c"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.368,
+                        "y": 17.5
+                    },
+                    "uuid": "5b310a33-0c56-4fc2-b75a-bccd2ae5fb67"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Copper sliver (F.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (F.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        }
+    ]
+}

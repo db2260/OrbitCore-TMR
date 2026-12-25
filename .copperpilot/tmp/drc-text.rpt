@@ -1,0 +1,86 @@
+** Drc report for OrbitCore-TMR.kicad_pcb **
+** Created on 2026-12-24T10:02:15 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[copper_sliver]: Copper sliver (F.Cu)
+    Local override; warning
+[copper_sliver]: Copper sliver (F.Cu)
+    Local override; warning
+
+** Found 13 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.3250 mm, 42.5000 mm): Pad 11 [VMCU_B] of U24 on F.Cu
+    @(40.3250 mm, 40.0000 mm): Track [VMCU_B] on F.Cu, length 1.3500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(5.5360 mm, 45.9510 mm): Via [VMCU_A] on F.Cu - B.Cu
+    @(2.8350 mm, 47.9600 mm): Pad 1 [VMCU_A] of C51 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.8250 mm, 42.5000 mm): Pad 11 [VMCU_A] of U18 on F.Cu
+    @(7.7300 mm, 41.5750 mm): Track [VMCU_A] on F.Cu, length 0.9502 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.6500 mm, 17.0000 mm): Pad 6 [+3V3] of U2 on F.Cu
+    @(34.9770 mm, 30.0500 mm): Via [+3V3] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.3680 mm, 17.3200 mm): Via [+3V3] on F.Cu - B.Cu
+    @(55.3500 mm, 15.5000 mm): Pad 2 [+3V3] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.0877 mm, 35.9827 mm): Track [+3V3] on F.Cu, length 1.0079 mm
+    @(53.1350 mm, 33.7300 mm): Pad 1 [+3V3] of C105 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.6500 mm, 17.0000 mm): Pad 6 [+3V3] of U4 on F.Cu
+    @(55.3500 mm, 15.5000 mm): Pad 2 [+3V3] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.8983 mm, 18.5000 mm): Track [SW_3V3A] on F.Cu, length 1.1467 mm
+    @(35.7400 mm, 18.7500 mm): Pad 5 [SW_3V3A] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.7400 mm, 18.7500 mm): Pad 5 [SW_3V3B] of U13 on F.Cu
+    @(69.8250 mm, 20.7200 mm): Pad 2 [SW_3V3B] of C31 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.8250 mm, 20.7200 mm): Pad 2 [SW_3V3B] of C31 on F.Cu
+    @(72.4250 mm, 18.5000 mm): Pad 1 [SW_3V3B] of L4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.7400 mm, 6.7500 mm): Pad 8 [FB_5A] of U5 on F.Cu
+    @(36.4588 mm, 11.0479 mm): Track [FB_5A] on F.Cu, length 1.3041 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.7400 mm, 8.2500 mm): Pad 5 [SW_5A] of U5 on F.Cu
+    @(36.8250 mm, 10.0500 mm): Pad 2 [SW_5A] of C11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.7400 mm, 8.2500 mm): Pad 5 [SW_5B] of U11 on F.Cu
+    @(68.7400 mm, 8.9650 mm): Track [SW_5B] on F.Cu, length 0.0994 mm
+
+** Found 4 Footprint errors **
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(92.0000 mm, 4.0000 mm): Footprint H2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(4.0000 mm, 86.0000 mm): Footprint H3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(92.0000 mm, 86.0000 mm): Footprint H4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(4.0000 mm, 4.0000 mm): Footprint H1
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
